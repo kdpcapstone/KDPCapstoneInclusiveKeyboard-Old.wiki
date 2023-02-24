@@ -1,6 +1,6 @@
 ## Dyslexia
-
-
+tbd
+<br>
 ## Technical 
 ### AWS
 <a href="https://github.com/CrimsonPinnacle/cloud-labs/tree/main/compute-labs/aws" target="_blank">Setting up EC2 Instances/Lambda Functions</a>
