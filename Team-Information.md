@@ -6,6 +6,11 @@
     <th>Email Address</th>
   </tr>
   <tr>
+    <td>Alas Ali</td>
+    <td>TBD</td>
+    <td>TBD</td>
+  </tr>
+  <tr>
     <td>Annelise Blanchard</td>
     <td>TBD</td>
     <td>TBD</td>
@@ -16,19 +21,9 @@
     <td>napomoi@yahoo.com</td>
   </tr>
   <tr>
-    <td>Alas Ali</td>
-    <td>TBD</td>
-    <td>TBD</td>
-  </tr>
-  <tr>
     <td>Karen Petersen</td>
     <td>kdpcapstone</td>
     <td>kdpcapstone@gmail.com</td>
-  </tr>
-  <tr>
-    <td>Kyle Kennedy</td>
-    <td>kkennedy-gh</td>
-    <td>kylekenne@gmail.com</td>
   </tr>
   <tr>
     <td>TBD</td>
